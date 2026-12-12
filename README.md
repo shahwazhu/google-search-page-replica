@@ -1,37 +1,43 @@
 Google Search Page Replica
 
-A frontend recreation of the Google Search homepage, developed using pure HTML5 and CSS3 as part of my early frontend development journey in 2018.
-
-This project represents my initial exploration of webpage structure, styling, positioning and visual interface recreation using fundamental web technologies.
-
-Disclaimer: This is an independent educational project created for learning purposes. It is not affiliated with, endorsed by, or associated with Google.
-Project Preview
-
 <p align="center">
-<img src="assets/tamal.gif" alt="Google Search Page Replica - Website Preview" width="100%">
+<img src="assets/tamal.gif" alt="Google Search Page Replica Preview" width="100%">
 </p>
 
-About the Project
+<p align="center">
+<strong>A simple frontend recreation of the Google Search homepage.</strong>
+<br>
+Developed using pure HTML5 and CSS3.
+</p>
 
-The Google Search Page Replica is a frontend development project inspired by the visual layout of the Google Search homepage.
+<p align="center">
+<img src="https://img.shields.io/badge/HTML5-Frontend-orange?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS3-Styling-blue?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+<img src="https://img.shields.io/badge/Developed-2018-lightgrey?style=for-the-badge" alt="Developed in 2018">
+</p>
 
-The objective was to recreate a familiar search interface while experimenting with HTML elements, CSS styling, page layout and visual design.
+📌 About the Project
 
-The implementation was developed entirely using HTML and CSS, without JavaScript or additional frontend frameworks.
+Google Search Page Replica is an early frontend development project created during my learning journey in 2018.
 
-The original source code has been preserved to reflect my coding approach and development skills during my early learning period.
+The objective was to recreate the familiar visual interface of the Google Search homepage using fundamental web development technologies.
 
-Technologies Used
-HTML5 – Structuring webpage elements and content.
-CSS3 – Styling, layout, positioning and visual presentation.
-Key Highlights
-Google Search-inspired homepage design.
-Custom recreation of the search interface.
+The project focuses on webpage structure, CSS styling, positioning and visual presentation.
+
+It was developed entirely using HTML and CSS, without JavaScript or additional frontend frameworks.
+
+This is an independent educational project. It is not affiliated with, endorsed by, or associated with Google.
+🛠️ Technologies Used
+Technology	Purpose
+HTML5	Webpage structure and content
+CSS3	Styling, positioning and layout
+✨ Project Highlights
+Google Search-inspired homepage interface.
+Custom recreation of the search page layout.
 HTML-based webpage structure.
-CSS-based styling and layout implementation.
-Independent frontend development without JavaScript or frameworks.
-
-Repository Structure
+CSS-based styling and visual presentation.
+Built without JavaScript or external frontend frameworks.
+📂 Project Structure
 text
 google-search-page-replica/
 │
@@ -45,9 +51,9 @@ google-search-page-replica/
 │
 └── README.md
 
-Getting Started
+🚀 Getting Started
 
-No installation, dependencies or additional setup are required.
+No installation or additional dependencies are required.
 
 1. Clone the repository
 
@@ -61,40 +67,48 @@ bash
 cd google-search-page-replica
 
 
-3. Run the project
+3. Launch the project
 
-Open index.html directly in your preferred web browser.
+Open index.html in any modern web browser.
 
-Alternatively, open the project folder in Visual Studio Code and use the Live Server extension.
+Alternatively, use the Live Server extension in Visual Studio Code.
 
-Learning Outcomes
+🎯 Learning Outcomes
 
-Developing this project helped me gain practical experience in:
+Working on this project helped me develop practical knowledge of:
 
-Understanding HTML document structure.
-Working with CSS selectors and styling properties.
-Creating webpage layouts and positioning elements.
-Recreating familiar user interface designs.
-Understanding the relationship between HTML structure and CSS presentation.
-Building frontend interfaces without relying on frameworks or libraries.
-Project Background
-Detail	Information
-Project	Google Search Page Replica
-Development Period	2018
+HTML document structure and semantic elements.
+CSS selectors and styling properties.
+Webpage layouts and element positioning.
+Visual interface recreation.
+Organizing frontend project files and assets.
+Building webpages using fundamental technologies.
+📖 Project Background
+Project Detail	Information
+Project Name	Google Search Page Replica
+Development Year	2018
 Category	Early Career Project
 Domain	Frontend Development
-Technologies	HTML5, CSS3
+Technologies	HTML5 & CSS3
 Project Type	Independent Learning Project
 
-This project reflects my early interest in frontend development and my efforts to build practical programming skills during my initial development journey.
+This project represents a part of my early software development journey.
 
-The original implementation is intentionally preserved without modernization or AI-assisted modifications, maintaining the authenticity of the work as it was originally developed.
+The original source code has intentionally been preserved in its original form to maintain the authenticity of my work and demonstrate my development approach during that period.
 
-Author
+No AI-generated code or modernization has been introduced into the original implementation.
 
+👨‍💻 Author
 Shahwaz Hussain
 
-GitHub: https://github.com/shahwazhu
-LinkedIn: LinkedIn Profile
+Cybersecurity Professional | VAPT | Application Security | Early Frontend Development Projects
 
-An original early-career frontend development project from 2018, preserved as part of my software development journey.
+<p>
+<a href="https://github.com/shahwazhu">GitHub</a>
+&nbsp; · &nbsp;
+<a href="https://linkedin.com/in/">LinkedIn</a>
+</p>
+
+<p align="center">
+<i>An original early-career development project from 2018, preserved as part of my programming journey.</i>
+</p>
