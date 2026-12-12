@@ -79,8 +79,8 @@ google-search-page-replica/
 │
 ├── assets/
 │   ├── leaves.png
-|   ├── logo.jpg 
-|   ├── tamal.gif
+│   ├── logo.jpg 
+│   ├── tamal.gif
 │
 └── README.md
 </pre>
