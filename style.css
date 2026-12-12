@@ -1,0 +1,172 @@
+
+/*  ------------------------------- CSS STYLE SHEET ------------------------------------------  */
+
+body{
+	background-color: white;    /* apple type cbg color -  #f2f2f2 */
+
+}
+
+body *, html * {
+	box-sizing: border-box;
+}
+
+/*  ======================== ADMIN , LOGIN ICON AREA ===================  */
+
+
+.icons {
+	padding-right:19px;
+	margin-top: -121px;
+	text-align: right;
+	
+}
+
+.effects:hover {
+	color: green;
+
+} 
+
+.spacing {
+    padding-left: 9px;
+}
+
+
+/* =============================== SEARCH BOX CONTAINING AREA ==============================================  */
+
+
+.container {
+	position: absolute;
+	left: 47%;
+	top: 45.5%;
+	/*transform: translate(-50%);*/
+}
+
+
+.search-box input {
+	position: absolute;
+	border:  2px solid dodgerblue;
+	border-radius: 20px;
+	width: 21vw;
+	height: 2vw;
+	padding: 0 10px;
+	background-color: none;   /* bg color of search box  */
+	color: red;   /*input text color  */
+	font-size: 1.3vw;
+	line-height: 25px; 
+	cursor: pointer;
+	cursor: text;
+}
+
+
+
+/*  =============================== MAIN TEXT CONTAINING AREA  ==========================  */
+
+
+.container-float {
+	
+	position: absolute;
+	left: 27%;
+	top: 36.5%;
+	/*transform: translate(0%);*/
+}
+
+
+.txt{ 
+	color: dodgerblue;
+	/*font-size: 3em;*/
+	font-size: 3vw;
+	text-shadow: 1px 1px;
+
+}
+
+
+/*  ==================== FOOTER ==================================   */
+
+
+.footer {
+
+   position: fixed;
+   left: 0;
+   right: 0;
+   bottom: 0;
+   width: 100%;
+   background-color: white;
+   color: slategray;
+   text-align: left;
+   padding: 0px 37px;
+
+
+}
+
+.footer ul li {
+	display: inline-block;
+	padding: 17px;
+	font-size: 1vw;
+	font-family: audiowide;  /*orbitron, nonoton, audiowide  */
+}
+
+
+.listing ul li {
+	display: inline;
+}
+
+
+.links {
+	color:dodgerblue;
+}
+
+
+.links:hover {
+	color: green;
+}
+
+.gap{
+	padding-left: 455px;
+}
+
+
+
+/*  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx----- END OF CSS ------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx  */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
